@@ -1,0 +1,5 @@
+# SANet minimal runtime dependencies (WSL Ubuntu 22.04, Python 3.10)
+numpy>=1.23
+sympy>=1.11
+scikit-learn>=1.1
+torch>=2.1

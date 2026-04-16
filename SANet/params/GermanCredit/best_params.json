@@ -1,0 +1,15 @@
+{
+  "hidden_units_1": 10,
+  "hidden_units_2": 4,
+  "lr": 0.00534866838643526,
+  "batch_size": 293,
+  "num_epochs": 1621,
+  "num_intervals": 14,
+  "k": 2,
+  "cov_lambda": 0.617944567016357,
+  "patience": 90,
+  "grid_bound": 2.098582530403768,
+  "weight_decay": 1.2552831066468708e-06,
+  "grad_clip_norm": 3.0723993671359997
+}
+
